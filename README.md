@@ -1,43 +1,38 @@
-## Hi, I'm Harsh Solanki 👋
+# Hi, I'm Harsh Solanki 👋
 
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-informational?style=flat&logo=Python&logoColor=white&color=2bbc8a)
-![Deep Learning](https://img.shields.io/badge/Deep_Learning-informational?style=flat&logo=TensorFlow&logoColor=white&color=2bbc8a)
-![MLOps](https://img.shields.io/badge/MLOps-informational?style=flat&logo=GitHub-Actions&logoColor=white&color=2bbc8a)
-![Full Stack Engineering](https://img.shields.io/badge/Full_Stack-informational?style=flat&logo=React&logoColor=white&color=2bbc8a)
-![AWS](https://img.shields.io/badge/AWS-informational?style=flat&logo=Amazon-AWS&logoColor=white&color=2bbc8a)
+![Location](https://img.shields.io/badge/Dubai-UAE-informational?style=flat&color=2bbc8a)
+![Role](https://img.shields.io/badge/Lead-Applied_AI_Engineering-informational?style=flat&logo=anthropic&logoColor=white&color=2bbc8a)
+![Focus](https://img.shields.io/badge/Agentic_Systems-Multi_Agent_Orchestration-informational?style=flat&logo=langchain&logoColor=white&color=2bbc8a)
 
-I'm a Senior ML Engineer at Target Tech India, passionate about deep learning in computer vision and full-stack engineering. My expertise spans Python, AWS, Springboot, Java, Scala, Kafka, PyTorch, TensorFlow, Flask, FastAPI, React, and Docker. A professional introvert, I love to write, learn, and explore new technologies every day.
+I lead the Applied AI Engineering team at **[Deriv](https://deriv.com)** in Dubai, where a small, dangerous group of us ships production AI products that actual humans depend on — customer intelligence platforms, creative generation tools, compliance agents, partner analytics, and the occasional thing nobody asked for but everyone ends up using.
 
-- 🔭 I’m currently working on building a MLOps platform from scratch.
-- 🌱 I’m currently learning about advanced machine learning techniques and full-stack development.
-- 👯 I’m looking to collaborate on projects involving computer vision and natural language processing.
-- 🤔 I’m looking for help with deep learning in computer vision.
-- 💬 Ask me about machine learning, AWS, full-stack development, or anything tech-related.
-- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/solankiharsh/)
+Before Deriv, I built MLOps and GenAI platforms at **Target**, trained models at **Quantiphi**, and started out as a Business Analyst at **Amazon**. PGP in Data Science & ML from **University of Chicago Graham School**.
 
-### A Bit More About Me
+### What I think about most days
 
-I'm driven by a mathematical captivation and a curiosity to question and improve existing processes. My work in machine learning covers algorithms like Decision Trees, SVMs, Neural Networks, and much more. I'm also skilled in statistical techniques and experienced with a variety of data applications and databases.
+- **Agentic systems that don't collapse in production** — LangGraph, Hatchet, Temporal, R2R, Guardrails, and the unsexy glue that makes them boring enough to trust.
+- **Federated multi-agent architectures** — how separate squads ship AI independently without the whole thing turning into a distributed monolith.
+- **The bridge between AI research and product** — PRDs, evaluation harnesses, phased rollouts, and the kind of observability that tells you *why* a thing broke at 3am.
+- **Quant / algo trading** on the side — building my own infrastructure on NautilusTrader + VectorBT + OpenAlgo because apparently my day job isn't enough.
 
-🔍 My core competencies include:
-- Machine Learning and Deep Learning
-- Data Mining and Data Engineering
-- Natural Language Processing and Computer Vision
-- Data Analysis and Visualization
+### About this account
 
-📈 I enjoy turning complex data into compelling stories through visualization, and I'm passionate about empathetic leadership and clear communication within teams.
+This is my **personal GitHub** — mostly older learning projects, ML experiments, and the occasional weekend side quest. Most of the production systems I build (CreativeForge, SponsorFlow, Nexus, and friends) live in Deriv's private org, so you won't see them here.
 
-### Some of My Work
+If you want the other side of the wall:
 
-[![Lending Club Insights and Modeling](https://github-readme-stats.vercel.app/api/pin/?username=solankiharsh&repo=Lending_Club_Insights_and_Modeling)](https://github.com/solankiharsh/Lending_Club_Insights_and_Modeling)
-[![Fraud Detection](https://github-readme-stats.vercel.app/api/pin/?username=solankiharsh&repo=Fraud_Detection)](https://github.com/solankiharsh/Fraud_Detection)
-[![Don't Overfit](https://github-readme-stats.vercel.app/api/pin/?username=solankiharsh&repo=Dont_Overfit)](https://github.com/solankiharsh/Dont_Overfit)
-[![Learning Deep Learning](https://github-readme-stats.vercel.app/api/pin/?username=solankiharsh&repo=learning_deeplearning)](https://github.com/solankiharsh/learning_deeplearning)
-[![Automating Video Editing](https://github-readme-stats.vercel.app/api/pin/?username=solankiharsh&repo=Automating-video-editing)](https://github.com/solankiharsh/Automating-video-editing)
-[![CoWIN Vaccine Availability](https://github-readme-stats.vercel.app/api/pin/?username=solankiharsh&repo=cowin_vaccine_availability)](https://github.com/solankiharsh/cowin_vaccine_availability)
+- 📝 I write on [Substack](https://substack.com/@solankiharsh) and [Medium](https://medium.com/@solharsh) about AI engineering, production agent systems, and occasional product philosophy.
+- 💼 [LinkedIn](https://www.linkedin.com/in/solankiharsh/) for the professional version of the story.
+- 🎓 I run AI workshops — most recently in Dubai and Jordan — for engineers getting started with production LLM systems.
 
+### Happy to talk about
 
-![Harsh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=solankiharsh&show_icons=true&theme=radical)
+Multi-agent orchestration · RAG that actually works · LLM evaluation · AI product development · Hiring & team-building for applied AI · Why your agent keeps hallucinating and what to do about it · Algorithmic trading infra · How to ship AI inside a regulated business without getting fired
 
-Outside of work, I value meeting new people, engaging in deep conversations, and building lasting relationships. I believe in the power of empathy, gratitude, and networking to foster meaningful connections and achieve professional success.
+### Reach out
 
+[LinkedIn](https://www.linkedin.com/in/solankiharsh/) is fastest. I read everything, I reply to most of it.
+
+<!--
+README last refreshed: 2026. If you're reading this in the future and it still says Target, I've disappointed you.
+-->
