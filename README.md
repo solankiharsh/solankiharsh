@@ -1,12 +1,12 @@
 # Hi, I'm Harsh Solanki 👋
 
 ![Location](https://img.shields.io/badge/Dubai-UAE-informational?style=flat&color=2bbc8a)
-![Role](https://img.shields.io/badge/Lead-Applied_AI_Engineering-informational?style=flat&logo=anthropic&logoColor=white&color=2bbc8a)
+![Role](https://img.shields.io/badge/Layer10-Principal_Platform_Architect-informational?style=flat&logo=anthropic&logoColor=white&color=2bbc8a)
 ![Focus](https://img.shields.io/badge/Agentic_Systems-Multi_Agent_Orchestration-informational?style=flat&logo=langchain&logoColor=white&color=2bbc8a)
 
-I lead the Applied AI Engineering team at **[Deriv](https://deriv.com)** in Dubai, where a small, dangerous group of us ships production AI products that actual humans depend on — customer intelligence platforms, creative generation tools, compliance agents, partner analytics, and the occasional thing nobody asked for but everyone ends up using.
+I'm Principal Platform Architect at **Layer10** in Dubai. Before that I led the Applied AI Engineering team at **[Deriv](https://deriv.com)**, where a small, dangerous group of us shipped production AI products that actual humans depend on — customer intelligence platforms, creative generation tools, compliance agents, partner analytics, and the occasional thing nobody asked for but everyone ended up using.
 
-Before Deriv, I built MLOps and GenAI platforms at **Target**, trained models at **Quantiphi**, and started out as a Business Analyst at **Amazon**. PGP in Data Science & ML from **University of Chicago Graham School**.
+Earlier, I built MLOps and GenAI platforms at **Target**, trained models at **Quantiphi**, and started out as a Business Analyst at **Amazon**. PGP in Data Science & ML from **University of Chicago Graham School**.
 
 ### What I think about most days
 
@@ -17,7 +17,7 @@ Before Deriv, I built MLOps and GenAI platforms at **Target**, trained models at
 
 ### About this account
 
-This is my **personal GitHub** — mostly older learning projects, ML experiments, and the occasional weekend side quest. Most of the production systems I build (CreativeForge, SponsorFlow, Nexus, and friends) live in Deriv's private org, so you won't see them here.
+This is my **personal GitHub** — mostly older learning projects, ML experiments, and the occasional weekend side quest. Most of the production systems I've built (CreativeForge, SponsorFlow, Nexus, and friends) live in private company repos, so you won't see them here.
 
 If you want the other side of the wall:
 
